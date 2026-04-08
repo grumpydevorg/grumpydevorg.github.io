@@ -1,0 +1,125 @@
+---
+
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<title>grumpydev</title>
+		<meta name="description" content="Rick Morgans — CTO, builder, stochastic wave rider." />
+		<meta property="og:title" content="grumpydev" />
+		<meta property="og:description" content="Rick Morgans — CTO, builder, stochastic wave rider." />
+		<meta property="og:image" content="/images/og.png" />
+		<style>
+			* { margin: 0; padding: 0; box-sizing: border-box; }
+
+			body {
+				background: #0a0a0a;
+				color: #e0e0e0;
+				font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+			}
+
+			.hero {
+				position: fixed;
+				inset: 0;
+				z-index: 0;
+				background: url('/images/hero.png') center/cover no-repeat;
+				opacity: 0.3;
+			}
+
+			main {
+				position: relative;
+				z-index: 1;
+				max-width: 600px;
+				padding: 2rem;
+				text-align: center;
+			}
+
+			h1 {
+				font-size: 2.5rem;
+				font-weight: 300;
+				letter-spacing: 0.1em;
+				margin-bottom: 0.5rem;
+				color: #fff;
+			}
+
+			.tagline {
+				font-size: 1rem;
+				color: #888;
+				margin-bottom: 3rem;
+				font-weight: 300;
+			}
+
+			.links {
+				display: flex;
+				flex-direction: column;
+				gap: 1rem;
+			}
+
+			.links a {
+				display: block;
+				padding: 1rem 2rem;
+				border: 1px solid #333;
+				border-radius: 8px;
+				color: #e0e0e0;
+				text-decoration: none;
+				transition: all 0.2s;
+				background: rgba(255, 255, 255, 0.02);
+			}
+
+			.links a:hover {
+				border-color: #c8a84e;
+				background: rgba(200, 168, 78, 0.05);
+				color: #fff;
+			}
+
+			.links .label {
+				font-size: 1.1rem;
+				font-weight: 500;
+			}
+
+			.links .desc {
+				font-size: 0.85rem;
+				color: #666;
+				margin-top: 0.25rem;
+			}
+
+			footer {
+				position: fixed;
+				bottom: 1.5rem;
+				z-index: 1;
+				font-size: 0.75rem;
+				color: #444;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="hero"></div>
+		<main>
+			<h1>grumpydev</h1>
+			<p class="tagline">Rick Morgans — CTO @ SuperSensory Technologies</p>
+			<div class="links">
+				<a href="https://nih.grumpydev.org">
+					<div class="label">NIH Grants Explorer</div>
+					<div class="desc">690,000 research grants. Semantic search. Interactive visualization.</div>
+				</a>
+				<a href="https://github.com/grumpydevorg">
+					<div class="label">GitHub</div>
+					<div class="desc">Open source projects and experiments.</div>
+				</a>
+				<a href="https://www.meetup.com/aws-user-group-adelaide/">
+					<div class="label">AWS User Group Adelaide</div>
+					<div class="desc">Monthly meetups at CORE Innovation Hub.</div>
+				</a>
+			</div>
+		</main>
+		<footer>riding the stochastic wave</footer>
+	</body>
+</html>
